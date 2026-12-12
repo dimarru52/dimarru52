@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @dimarru52
-- 👀 I’m interested in creating games on the RPG maker engine
-- 🌱 I’m currently learning RPG maker MV and VX Ace
+- 👀 I’m interested in creating games on the Unity , rpg maker and Scratch
+- 🌱 I’m currently learning Unity and C#
 - 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me telegram:@dimar_RU
+- 📫 How to reach me idk
 - 😄 Pronouns: Dima, Dimonchik
 - ⚡ Fun fact: I'm from Russia and we don't actually keep brown bears as pets.
 
